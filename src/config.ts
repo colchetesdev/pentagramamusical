@@ -2,7 +2,6 @@
 export const LINKS = {
   android: 'https://drive.google.com/file/d/1TL1lyt81w2Xeqwx0_xG0Xnhz8Ajl_xBX/view?usp=sharing',
   iphone: '',
-  web: 'https://claude.ai/artifact/6GvA3mJsGzxrEpKVZVD4UF',
 };
 /** Tamanho do APK. Atualize junto com o arquivo. */
 export const TAMANHO_ANDROID = '53 MB';

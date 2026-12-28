@@ -51,7 +51,7 @@ function Janela() {
           <li>Se o Android pedir, permita instalar apps desta fonte. Ele pergunta porque o app ainda não está na Play Store.</li>
         </ol>
       ) : null}
-      <a className="bt leve" href={LINKS.web} target="_blank" rel="noopener">Jogar no navegador</a>
+      <a className="bt leve" href="#jogar">Jogar no navegador</a>
     </div>
   );
 }

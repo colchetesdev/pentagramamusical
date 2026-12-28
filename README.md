@@ -2,7 +2,7 @@
 
 Página de divulgação do Pentagrama, app em português que ensina a ler partitura jogando. Feita primeiro para celular, com React, TypeScript e Vite.
 
-O visitante joga antes de baixar: o celular ilustrado da abertura tem cinco perguntas de verdade, com som.
+O visitante joga antes de baixar: o celular ilustrado da abertura tem cinco perguntas de verdade, com som. E o jogo completo roda na própria página, em `#jogar`, com 25 lições, treino livre, revisão dos erros e ajustes.
 
 ## O que tem na página
 
@@ -11,6 +11,7 @@ O visitante joga antes de baixar: o celular ilustrado da abertura tem cinco perg
 - Metrônomo que muda de velocidade com a dificuldade
 - Dica de posição em oito instrumentos
 - Botão de baixar sempre por perto, com uma janela que se adapta a Android e iPhone
+- Jogo completo no navegador, carregado só quando alguém resolve jogar
 
 ## Rodar o projeto
 
@@ -40,7 +41,6 @@ Tudo fica em `src/config.ts`:
 | --- | --- |
 | `LINKS.android` | Link do APK ou da Play Store |
 | `LINKS.iphone` | Link da App Store. Vazio, aparece "Em breve" |
-| `LINKS.web` | Versão que roda no navegador |
 | `TAMANHO_ANDROID` | Tamanho mostrado no botão |
 | `ANDROID_E_APK` | Mude para `false` quando o app estiver na Play Store |
 
@@ -53,7 +53,17 @@ src/
   musica.ts    notas e som
   estilo.css   cores, tipografia e layout
   secoes/      cada parte da página
+  rotas.ts     endereços do jogo
+  jogo/
+    musica/    teoria, pauta, perguntas e aulas (as mesmas do app)
+    som/       síntese e reprodução
+    estado/    regras da rodada e progresso
+    telas/     telas do jogo
 ```
+
+## Progresso do jogo
+
+Fica salvo no navegador de quem joga (`localStorage`), sem conta e sem servidor. Não passa para o app do Android nem para outro aparelho.
 
 ## Créditos
 
